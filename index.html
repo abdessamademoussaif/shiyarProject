@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي التجريبي</title>
+  <meta name="description" content="موقع تجريبي لعرض الصور والفيديو والصوت باستخدام HTML و CSS فقط">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1><img src="media/color-palette.png" alt="لوحة الألوان" height="40"> موقعي تجريبي</h1>
+    <p>تصميم بسيط يعرض صور، فيديو، وصوت بشكل احترافي</p>
+  </header>
+
+  <main>
+    <!-- قسم الصور -->
+    <section class="gallery">
+      <h2>📸 صور</h2>
+      <div class="images">
+        <img src="https://www.bigfootdigital.co.uk/wp-content/uploads/2020/07/image-optimisation-scaled.jpg" alt="صورة 1">
+        <img src="https://www.bigfootdigital.co.uk/wp-content/uploads/2024/05/pexels-pixabay-39284-scaled.jpg" alt="صورة 2">
+        <img src="https://www.bigfootdigital.co.uk/wp-content/uploads/2024/04/arkan-perdana-eKTLh4_u7Ao-unsplash-scaled.jpg" alt="صورة 3">
+      </div>
+    </section>
+
+    <!-- قسم الفيديو -->
+    <section class="video">
+      <h2>🎥 فيديو</h2>
+      <video controls>
+        <source src="media/video.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو
+      </video>
+    </section>
+
+    <!-- قسم الصوت -->
+    <section class="audio">
+      <h2>🎵 صوت</h2>
+      <audio controls>
+        <source src="media/audio.mp3" type="audio/mpeg">
+        متصفحك لا يدعم تشغيل الصوت
+      </audio>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - تم الإنشاء لأجل مشروع دورة كودر شيار</p>
+  </footer>
+
+</body>
+</html>
